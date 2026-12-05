@@ -1,0 +1,37 @@
+{
+  "name": "kanshan-companion",
+  "version": "0.1.0",
+  "private": true,
+  "description": "刘看山桌面伙伴原型",
+  "main": "desktop/main.cjs",
+  "scripts": {
+    "start": "node scripts/start.cjs",
+    "preview": "node scripts/preview.cjs",
+    "test": "node --test tests/*.test.cjs",
+    "pack": "electron-builder --win portable"
+  },
+  "devDependencies": {
+    "electron": "^43.0.0",
+    "electron-builder": "^26.0.0"
+  },
+  "build": {
+    "appId": "local.kanshan.companion",
+    "productName": "看山串门",
+    "files": [
+      "desktop/**",
+      "app/**",
+      "assets/**",
+      "package.json"
+    ],
+    "directories": {
+      "output": "release"
+    },
+    "win": {
+      "icon": "assets/icon.ico",
+      "target": "portable"
+    }
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  }
+}
